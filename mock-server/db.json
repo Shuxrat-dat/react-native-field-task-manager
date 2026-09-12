@@ -1,0 +1,33 @@
+{
+  "tasks": [
+    {
+      "id": "task_demo_1",
+      "title": "Inspect Electrical Panel A-4",
+      "description": "Perform scheduled safety audit and check voltage indicators on Main Station Panel A-4.",
+      "dueDate": "2026-09-12T14:30:00.000Z",
+      "location": "North Substation, Sector 7",
+      "latitude": 55.7558,
+      "longitude": 37.6173,
+      "attachments": [],
+      "status": "NEW",
+      "createdAt": "2026-09-11T08:00:00.000Z",
+      "updatedAt": "2026-09-11T08:00:00.000Z",
+      "syncStatus": "SYNCED"
+    },
+    {
+      "id": "task_demo_2",
+      "title": "Replace Hydraulic Filter",
+      "description": "Replace worn hydraulic return filter in Crane Unit 12. Document pressure after swap.",
+      "dueDate": "2026-09-11T18:00:00.000Z",
+      "location": "Central Logistics Depot",
+      "latitude": 55.7601,
+      "longitude": 37.6255,
+      "attachments": [],
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-09-11T09:15:00.000Z",
+      "updatedAt": "2026-09-11T09:30:00.000Z",
+      "syncStatus": "SYNCED"
+    }
+  ],
+  "history": []
+}
